@@ -1,16 +1,74 @@
-# React + Vite
+# Saumya Kushwaha - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, showing my education, skills, internships, projects and certifications.
 
-Currently, two official plugins are available:
+Live site: https://saumya-portfolio-lac.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Responsive layout for desktop, tablet and mobile
+- Dark and light theme
+- Navigation that highlights the current section
+- Project filters, search and a details popup
+- FlowForge highlight with an animated workflow diagram
+- Internship timeline with certificate links
+- Floating contact bar with a share button
+- Scroll animations, reduced when the device asks for less motion
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Plain CSS
+- React Icons
+- Vercel for hosting
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+You need Node.js 20.19+ or 22.12+.
+
+```bash
+git clone https://github.com/saumya-2005/saumya-portfolio.git
+cd saumya-portfolio
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+To create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+
+```
+public/                 Photo and resume
+src/
+  components/           Page sections and shared UI
+  data/portfolio.js     Profile, experience, projects and certificates
+  App.jsx               Page layout
+  index.css             Styles and themes
+  useAnimations.js      Scroll animations
+```
+
+## Updating content
+
+Most details are in `src/data/portfolio.js`. The FlowForge highlight is edited in `src/components/Spotlight.jsx`.
+
+After a change, push it to GitHub and Vercel redeploys the site:
+
+```bash
+git add .
+git commit -m "Update portfolio"
+git push
+```
+
+## Contact
+
+- Email: saumyakushwaha1601@gmail.com
+- LinkedIn: https://linkedin.com/in/saumya-kushwaha-691457301
+- GitHub: https://github.com/saumya-2005
